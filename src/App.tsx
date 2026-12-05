@@ -157,7 +157,7 @@ export default function App() {
               {/* <RSVPForm /> */}
 
               {/* Section 9: Share Invitation */}
-              <ShareInvitation />
+              {/* <ShareInvitation /> */}
 
               {/* Section 10: Photographic Couple Footer */}
               <Footer />
